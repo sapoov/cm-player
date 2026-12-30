@@ -1,9 +1,9 @@
 
 # CM Player
 
-![Screenshot](assets/sc.png)
+CM Player is a cassette-style local music player. Check out the post [here](https://sapoov.github.io/posts/cm-player/).
 
-CM Player is a cassette-style local music player. Check out the pose [here](https://sapoov.github.io/posts/cm-player/).
+![Screenshot](assets/sc.png)
 
 ## Installation
 
