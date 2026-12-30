@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>CM Player cassette</title>
+  <rect x="96" y="96" width="832" height="832" rx="186" fill="#25292d"/>
+  <rect x="173" y="295" width="678" height="434" rx="58" fill="#15181a"/>
+  <rect x="183" y="279" width="658" height="434" rx="54" fill="#d8d8d1"/>
+  <rect x="221" y="319" width="582" height="260" rx="28" fill="#f1eee4"/>
+  <path d="M221 347a28 28 0 0 1 28-28h526a28 28 0 0 1 28 28v48H221z" fill="#be453d"/>
+  <rect x="270" y="420" width="484" height="137" rx="68.5" fill="#25292d"/>
+  <rect x="392" y="449" width="240" height="79" rx="23" fill="#805837"/>
+  <g fill="#eeece3">
+    <circle cx="360" cy="488.5" r="44"/>
+    <circle cx="664" cy="488.5" r="44"/>
+  </g>
+  <g fill="#25292d">
+    <path id="hub" d="M351 464h18v11l10 6 10-5 8 15-10 6v12h-17l-10 7-10-7h-17v-12l-10-6 8-15 10 5 10-6z"
+          transform="translate(72 98) scale(.8)"/>
+    <use xlink:href="#hub" x="304"/>
+  </g>
+  <path d="M310 713l42-101h320l42 101z" fill="#9da2a0"/>
+  <g fill="#4c5354">
+    <circle cx="396" cy="660" r="13"/>
+    <circle cx="628" cy="660" r="13"/>
+  </g>
+</svg>
